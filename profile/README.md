@@ -28,7 +28,7 @@ If something we make saves you five minutes or gets you home before dark, that's
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[TOAST](https://github.com/Toastbyte-Studios/TOAST)** | Trusted Outdoor And Survival Toolkit — an offline-first emergency preparedness app with maps, guides, references, and utilities for hikers, preppers, and anyone who wants to be ready. | React Native · TypeScript |
+| **[ColdBoot](https://github.com/Toastbyte-Studios/coldboot)** | An offline-first emergency preparedness app with maps, guides, references, and utilities for hikers, preppers, and anyone who wants to be ready. | React Native · TypeScript |
 | **[GitAll](https://github.com/Toastbyte-Studios/git-all)** | Contribution heatmaps from GitHub, GitLab, Bitbucket, and Gitea/Forgejo in one view — plus embeddable SVGs for your README. | TypeScript · AGPL-3.0 |
 | **[Alley Admin](https://github.com/Toastbyte-Studios/alley-admin)** | Web-based bowling league management — rosters, digital scorekeeping, USBC-compliant handicaps, standings, scheduling, and tournament brackets in one browser app. Coming soon; the repo is currently the waitlist site at [alleyadmin.app](https://alleyadmin.app). | Astro · TypeScript · Cloudflare Workers |
 | **[toast-byte-studios](https://github.com/Toastbyte-Studios/toast-byte-studios)** | Source for [toastbyte.studio](https://toastbyte.studio/) and shared brand assets. | TypeScript |
