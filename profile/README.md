@@ -37,7 +37,6 @@ If something we make saves you five minutes or gets you home before dark, that's
 
 ## How we work
 
-- **Offline-first.** If a feature breaks without a network, it isn't finished.
 - **TypeScript everywhere.** Strict mode, linted, formatted, tested.
 - **Maintained after launch.** Shipping is the start of the work, not the end.
 - **Small surface area.** We'd rather do four things well than forty adequately.
