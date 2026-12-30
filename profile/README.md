@@ -5,7 +5,7 @@
 # Toastbyte Studios
 
 **An independent software studio in Las Vegas.**
-Software that works offline, loads fast, and is maintained after launch.
+Software we build, ship and maintain.
 
 [![Website](https://img.shields.io/badge/toastbyte.studio-0f0f10?logo=firefox&logoColor=white)](https://toastbyte.studio/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -18,34 +18,34 @@ Software that works offline, loads fast, and is maintained after launch.
 
 ## About
 
-Toastbyte Studios builds its own products rather than taking client work. The through-line is
-software you can rely on: **offline-first mobile apps** and **developer utilities**, written mostly
-in TypeScript, kept small, and open where we can.
+Toastbyte Studios is a small, self-funded studio that builds its own products. We design, engineer,
+ship and support everything in-house, and we keep looking after it once it's out.
 
 If something we make saves you five minutes or gets you home before dark, that's the whole point.
 
 ## What we're building
 
-| Project | What it is | Stack |
+| Project | What it is | Status |
 | --- | --- | --- |
-| **[ColdBoot](https://github.com/Toastbyte-Studios/coldboot)** | An offline-first emergency preparedness app with maps, guides, references, and utilities for hikers, preppers, and anyone who wants to be ready. | React Native · TypeScript |
-| **[GitAll](https://github.com/Toastbyte-Studios/git-all)** | Contribution heatmaps from GitHub, GitLab, Bitbucket, and Gitea/Forgejo in one view — plus embeddable SVGs for your README. | TypeScript · AGPL-3.0 |
-| **[Alley Admin](https://github.com/Toastbyte-Studios/alley-admin)** | Web-based bowling league management — rosters, digital scorekeeping, USBC-compliant handicaps, standings, scheduling, and tournament brackets in one browser app. Coming soon; the repo is currently the waitlist site at [alleyadmin.app](https://alleyadmin.app). | Astro · TypeScript · Cloudflare Workers |
-| **[toast-byte-studios](https://github.com/Toastbyte-Studios/toast-byte-studios)** | Source for [toastbyte.studio](https://toastbyte.studio/) and shared brand assets. | TypeScript |
+| **[GitAll](https://gitall.app)** | Contribution heatmaps from GitHub, GitLab, Bitbucket and Gitea/Forgejo in one view, side by side or merged. Free, no login. Source: [git-all](https://github.com/Toastbyte-Studios/git-all). | Live |
+| **[ColdBoot](https://coldboot.app)** | A field kit for your phone: offline maps, a compass, Morse code, sun and moon times, pantry tracking and a survival library that works without signal. | Coming soon |
+| **[Alley Admin](https://alleyadmin.app)** | A browser-based console for running a bowling league: rosters, schedules, scoring and standings in one place. Source: [alley-admin](https://github.com/Toastbyte-Studios/alley-admin). | Coming soon |
+| **[toast-byte-studios](https://github.com/Toastbyte-Studios/toast-byte-studios)** | Source for [toastbyte.studio](https://toastbyte.studio/) and shared brand assets. | Live |
 
-→ [Browse all repositories](https://github.com/orgs/Toastbyte-Studios/repositories)
+→ [Browse all public repositories](https://github.com/orgs/Toastbyte-Studios/repositories)
 
 ## How we work
 
-- **TypeScript everywhere.** Strict mode, linted, formatted, tested.
+- **Right tool for the job.** We're not married to a platform, language or framework.
+- **Accounts only when they're needed.** We ask you to sign in only when there's data to protect.
+- **Honest timelines.** We share a date when we believe it. Until then, it's "coming soon."
 - **Maintained after launch.** Shipping is the start of the work, not the end.
-- **Small surface area.** We'd rather do four things well than forty adequately.
 
 ## Contributing
 
 Issues and pull requests are welcome on any public repo. The short version:
 
-1. Open an issue first for anything larger than a typo — it saves us both time.
+1. Open an issue first for anything larger than a typo. It saves us both time.
 2. Fork, branch, and keep commits focused.
 3. Run the repo's lint and test scripts before opening a PR.
 
@@ -54,12 +54,13 @@ Per-project setup and contribution details live in each repository's own README.
 ## Contact
 
 - **Bugs and feature requests:** open an issue on the relevant repository
-- **Everything else:** [toastbyte.studio/#/support](https://toastbyte.studio/#/support)
+- **Product support:** [support@toastbyte.studio](mailto:support@toastbyte.studio)
+- **Everything else:** [toastbyte.studio/support](https://toastbyte.studio/support)
+- **Follow along:** [Instagram](https://www.instagram.com/toastbytestudios) · [TikTok](https://www.tiktok.com/@toastbytestudios) · [X](https://x.com/ToastByteStudio)
 
 ## License
 
-Licensing is per-project — check the `LICENSE` file in each repository. `TOAST` is MIT;
-`git-all` is AGPL-3.0.
+Licensing is per project, so check the `LICENSE` file in each repository. GitAll is AGPL-3.0.
 
 <div align="center">
 <sub>Built by Toastbyte Studios 🍞</sub>
